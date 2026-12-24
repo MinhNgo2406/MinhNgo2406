@@ -1,4 +1,4 @@
-<img src="./night.svg" width="100%" alt="Minh Ngo">
+<img src="./night.svg" width="100%" alt="Minh Ngo — a train passes through a moonlit city skyline.">
 
 <p align="center"><strong>iOS&nbsp;Developer &nbsp;·&nbsp; Frontend&nbsp;Developer &nbsp;·&nbsp; Embedded&nbsp;Developer</strong></p>
 
