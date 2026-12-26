@@ -54,6 +54,8 @@ Browse a local music library by album art and play tracks with native Mac contro
 
 ## Skills
 
-**Frontend & design**　 React · TypeScript · JavaScript · Figma<br>
-**Mobile & desktop**　 Swift · React Native · Rust · Tauri<br>
-**Backend & embedded**　 Node.js · PostgreSQL · C++ · Arduino
+| Area | Technologies |
+| :--- | :--- |
+| **Frontend & design** | React · TypeScript · JavaScript · Figma |
+| **Mobile & desktop** | Swift · React Native · Rust · Tauri |
+| **Backend & embedded** | Node.js · PostgreSQL · C++ · Arduino |
