@@ -1,27 +1,51 @@
-<img src="./night.svg" width="100%" alt="Minh Ngo — a train passes through a moonlit city skyline.">
+<a href="https://mn-gold.vercel.app/"><img src="./assets/minh.svg" width="100%" alt="Minh Ngo — Frontend Developer. Visit my portfolio."></a>
 
-<p align="center"><strong>Hi, I’m Minh. I build apps for iPhone, Mac, and the web.</strong></p>
+## About
 
-<p align="center">I care about small details like native Mac menus and switching languages with the system. I also work on embedded systems.</p>
+I build web, iPhone, and Mac apps. I like finding shortcuts for everyday tasks. In Daybit, for example, you can check off a habit right from your Home Screen.
 
-### Selected projects
+[Portfolio ↗](https://mn-gold.vercel.app/)　 [Experience ↗](https://mn-gold.vercel.app/#experience)　 [Get in touch ↗](https://mn-gold.vercel.app/#contact)
 
-- **[Lịch Việt](https://github.com/MinhNgo2406/lich-Viet-ios)** · iOS<br>
-  View Vietnamese lunar dates alongside Google Calendar events, notes, and reminders.
-- **[Daybit](https://github.com/MinhNgo2406/Daybit)** · iOS<br>
-  Track habits offline in Vietnamese or English and explore a year of activity, week by week.
-- **[Sonora](https://github.com/MinhNgo2406/Sonora-rust)** · macOS<br>
-  Play local music with embedded album art and track details in a Rust and Tauri app.
-- **[AquaAtlas Vietnam](https://github.com/MinhNgo2406/AquaAtlasVN)** · Web<br>
-  Compare freshwater fish by tank size and water requirements in a Vietnamese-language aquarium guide.
+## Selected work
 
-<h3 align="center">Tech stack</h3>
+<details>
+<summary><samp>01</samp>　 <strong>AquaAtlas Vietnam</strong>　 ·　 Web</summary>
 
-<p align="center">
-  <img src="./assets/swift.svg" alt="Swift" height="34">
-  <img src="./assets/ts.svg" alt="TypeScript" height="34">
-  <img src="./assets/cpp.svg" alt="C++" height="34">
-  <img src="./assets/react.svg" alt="React" height="34">
-  <img src="./assets/js.svg" alt="JavaScript" height="34">
-  <img src="./assets/cs.svg" alt="C#" height="34">
-</p>
+Compare up to three freshwater fish species by tank size and water requirements, then plan a care routine in Vietnamese.
+
+[View repository ↗](https://github.com/MinhNgo2406/AquaAtlasVN)
+
+</details>
+
+<details>
+<summary><samp>02</samp>　 <strong>Daybit</strong>　 ·　 iOS</summary>
+
+Track habits offline, set reminders, and review a year of progress in Vietnamese or English.
+
+[View repository ↗](https://github.com/MinhNgo2406/Daybit)
+
+</details>
+
+<details>
+<summary><samp>03</samp>　 <strong>Lịch Việt</strong>　 ·　 iOS</summary>
+
+See Vietnamese lunar dates alongside Google Calendar events, notes, and reminders.
+
+[View repository ↗](https://github.com/MinhNgo2406/lich-Viet-ios)
+
+</details>
+
+<details>
+<summary><samp>04</samp>　 <strong>Sonora</strong>　 ·　 macOS</summary>
+
+Browse a local music library by album art and play tracks with native Mac controls. Built with Rust and Tauri.
+
+[View repository ↗](https://github.com/MinhNgo2406/Sonora-rust)
+
+</details>
+
+## Skills
+
+**Frontend & design**　 React · TypeScript · JavaScript · Figma<br>
+**Mobile & desktop**　 Swift · React Native · Rust · Tauri<br>
+**Backend & embedded**　 Node.js · PostgreSQL · C++ · Arduino
