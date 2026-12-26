@@ -1,4 +1,4 @@
-<a href="https://mn-gold.vercel.app/"><img src="./assets/minh.svg" width="100%" alt="Minh Ngo — Frontend Developer. Visit my portfolio."></a>
+<a href="https://mn-gold.vercel.app/"><img src="./assets/minh-wave.svg" width="100%" alt="Minh Ngo — Frontend Developer. Visit my portfolio."></a>
 
 ## About
 
