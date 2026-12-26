@@ -2,9 +2,17 @@
 
 ## About
 
-I build web, iPhone, and Mac apps. I like finding shortcuts for everyday tasks. In Daybit, for example, you can check off a habit right from your Home Screen.
+I'm Minh, a final-year IT student at Hoa Sen University looking for a frontend internship in Ho Chi Minh City. I build interfaces with React and TypeScript and make apps for iPhone and Mac.
 
-[Portfolio ↗](https://mn-gold.vercel.app/)　 [Experience ↗](https://mn-gold.vercel.app/#experience)　 [Get in touch ↗](https://mn-gold.vercel.app/#contact)
+For a quick look at my frontend work, try [Media Discovery Hub](https://github.com/MinhNgo2406/media-discovery-hub). It shows how I handle search requests as you type and keep a watchlist across visits.
+
+[Portfolio ↗](https://mn-gold.vercel.app/)　 [Get in touch ↗](https://mn-gold.vercel.app/#contact)
+
+## Experience
+
+**Frontend Developer Intern** · [ALTA Media](https://mn-gold.vercel.app/#experience) · 2021
+
+I turned Figma designs into reusable React components with TypeScript, tested layouts across screen sizes, and fixed interface bugs.
 
 ## Selected work
 
